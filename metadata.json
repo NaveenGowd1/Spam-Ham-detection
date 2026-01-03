@@ -1,0 +1,5 @@
+{
+  "name": "SpamGuard AI",
+  "description": "Professional Spam vs Ham classifier using NLP techniques. Includes a live React frontend and documentation for the Python/FastAPI backend.",
+  "requestFramePermissions": []
+}
